@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+package shortener;
+
+option go_package = "github.com/VladimirSharipov/shortener/internal/shortenerpb";
+
+service Shortener {
+  rpc CreateShortURL(CreateRequest) returns (CreateResponse);
+  rpc ResolveShortURL(ResolveRequest) returns (ResolveResponse);
+}
+
+message CreateRequest {
+  string original_url = 1;
+}
+
+message CreateResponse {
+  string short_code = 1;
+}
+
+message ResolveRequest {
+  string short_code = 1;
+}
+
+message ResolveResponse {
+  string original_url = 1;
+  bool found = 2;
+}
