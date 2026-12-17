@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: shortener
-          image: ghcr.io/vladimirsharipov/shortener-shortener:latest
+          image: ghcr.io/vladimirsharipov/shortener/server:latest
           imagePullPolicy: Always
           env:
             - name: MONGO_URI

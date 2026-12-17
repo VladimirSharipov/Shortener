@@ -41,8 +41,8 @@ jobs:
           file: Dockerfile.gateway
           push: true
           tags: |
-            ghcr.io/vladimirsharipov/shortener-gateway:latest
-            ghcr.io/vladimirsharipov/shortener-gateway:${{ github.sha }}
+            ghcr.io/vladimirsharipov/shortener/gateway:latest
+            ghcr.io/vladimirsharipov/shortener/gateway:${{ github.sha }}
 
       - uses: docker/build-push-action@v6
         with:
@@ -50,5 +50,5 @@ jobs:
           file: Dockerfile.shortener
           push: true
           tags: |
-            ghcr.io/vladimirsharipov/shortener-shortener:latest
-            ghcr.io/vladimirsharipov/shortener-shortener:${{ github.sha }}
+            ghcr.io/vladimirsharipov/shortener/server:latest
+            ghcr.io/vladimirsharipov/shortener/server:${{ github.sha }}

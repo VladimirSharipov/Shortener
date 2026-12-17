@@ -53,8 +53,8 @@ kubectl apply -f k8s/
 ```
 
 Образы собираются автоматически через GitHub Actions и публикуются в GHCR:
-- `ghcr.io/vladimirsharipov/shortener-gateway:latest`
-- `ghcr.io/vladimirsharipov/shortener-shortener:latest`
+- `ghcr.io/vladimirsharipov/shortener/gateway:latest`
+- `ghcr.io/vladimirsharipov/shortener/server:latest`
 
 После первого push в `main` сделай пакеты публичными в GitHub → Packages,
 либо добавь `imagePullSecrets` для приватного доступа.
